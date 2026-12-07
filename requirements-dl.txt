@@ -1,0 +1,12 @@
+# whole-slide image processing (WP3); install a CUDA build of torch first, see pytorch.org
+# OpenSlide C library is also required (e.g. dnf install openslide / apt install libopenslide0)
+torch>=2.11
+tiatoolbox>=2.1
+openslide-python>=1.4
+opencv-python-headless>=4.11
+scikit-image>=0.26
+pandas>=3.0
+numpy>=2.4
+matplotlib>=3.11
+pillow>=12
+pyarrow>=26
