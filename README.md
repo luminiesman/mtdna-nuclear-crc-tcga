@@ -1,6 +1,6 @@
 # Mitochondrial DNA copy number and nuclear genome architecture in colorectal cancer (TCGA)
 
-Analysis code for a master's thesis project. It asks whether the amount of mitochondrial DNA (mtDNA) in a colorectal tumour is linked to the state of its nuclear genome. The three angles are:
+Analysis code for a bachelor's thesis project. It asks whether the amount of mitochondrial DNA (mtDNA) in a colorectal tumour is linked to the state of its nuclear genome. The three angles are:
 
 - **WP1, genome:** ploidy, whole-genome doubling, aneuploidy, microsatellite instability.
 - **WP2, gene expression:** nuclear-lamina, chromatin and other pathways.
